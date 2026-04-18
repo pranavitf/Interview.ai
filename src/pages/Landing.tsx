@@ -82,7 +82,7 @@ export default function Landing() {
           <div className="mt-12 grid md:grid-cols-3 gap-6">
             {[
               { icon: Camera, title: "Real-time body language", body: "MediaPipe runs in your browser to track eye contact, head stability, posture, and warmth — no video ever uploaded." },
-              { icon: Brain, title: "AI content coaching", body: "Speak your answer; we transcribe it and grade structure, clarity, and STAR framing using Lovable AI." },
+              { icon: Brain, title: "AI content coaching", body: "Speak your answer; we transcribe it and grade structure, clarity, and STAR framing with Google Gemini — including a voice Gemini Live interviewer." },
               { icon: Sparkles, title: "A score that matters", body: "Every session gets a single number, concrete strengths, and a rewrite path — saved to your dashboard." },
             ].map((c, i) => (
               <div key={i} className="p-7 rounded-2xl bg-card border border-border/60 hover:border-foreground/30 transition-colors">
@@ -149,7 +149,7 @@ export default function Landing() {
       <footer className="border-t border-border/60 py-10">
         <div className="container flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
           <p>© {new Date().getFullYear()} Poise. Built for the interview that changes everything.</p>
-          <p className="font-mono text-xs">v1 · made with Lovable</p>
+          <p className="font-mono text-xs">v1 · Gemini · Poise</p>
         </div>
       </footer>
     </main>

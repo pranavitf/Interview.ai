@@ -3,5 +3,11 @@ project_id = "azhbjerzocrhtftjddru"
 [functions.coach-feedback]
 verify_jwt = false
 
+[functions.gemini-live-token]
+verify_jwt = false
+
+[functions.parse-resume]
+verify_jwt = false
+
 [functions.verify-xrpl-payment]
 verify_jwt = true

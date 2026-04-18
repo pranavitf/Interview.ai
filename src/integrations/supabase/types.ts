@@ -24,11 +24,17 @@ export type Database = {
           eye_contact_score: number | null
           id: string
           is_pro_feedback: boolean
+          job_description: string | null
+          job_title: string | null
+          live_score_snapshots: Json | null
           overall_score: number | null
           posture_score: number | null
           question: string
+          resume_summary: string | null
+          session_mode: string
           smile_score: number | null
           stability_score: number | null
+          target_duration_minutes: number | null
           user_id: string
         }
         Insert: {
@@ -40,11 +46,17 @@ export type Database = {
           eye_contact_score?: number | null
           id?: string
           is_pro_feedback?: boolean
+          job_description?: string | null
+          job_title?: string | null
+          live_score_snapshots?: Json | null
           overall_score?: number | null
           posture_score?: number | null
           question: string
+          resume_summary?: string | null
+          session_mode?: string
           smile_score?: number | null
           stability_score?: number | null
+          target_duration_minutes?: number | null
           user_id: string
         }
         Update: {
@@ -56,11 +68,17 @@ export type Database = {
           eye_contact_score?: number | null
           id?: string
           is_pro_feedback?: boolean
+          job_description?: string | null
+          job_title?: string | null
+          live_score_snapshots?: Json | null
           overall_score?: number | null
           posture_score?: number | null
           question?: string
+          resume_summary?: string | null
+          session_mode?: string
           smile_score?: number | null
           stability_score?: number | null
+          target_duration_minutes?: number | null
           user_id?: string
         }
         Relationships: []
